@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA Studio | Creative Digital Agency</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b16;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  position: sticky;
+  top: 0;
+  background: rgba(8,11,22,.95);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #6d8cff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #718fff;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background: radial-gradient(circle at 80% 40%, #182b65, #080b16 55%);
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.tag {
+  color: #7e9bff;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(45px, 7vw, 85px);
+  line-height: 1.08;
+  margin: 25px 0;
+}
+
+h1 span {
+  color: #718fff;
+}
+
+.hero p {
+  color: #aab0c2;
+  max-width: 550px;
+  margin-bottom: 35px;
+}
+
+.btn {
+  display: inline-block;
+  background: #718fff;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #496ce9;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 100px 10%;
+}
+
+.section-title {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #929bb2;
+  margin-bottom: 45px;
+}
+
+.services {
+  background: #0d1221;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #151c30;
+  padding: 30px;
+  border: 1px solid #27304a;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #718fff;
+}
+
+.card .emoji {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #9da6bd;
+  margin-top: 10px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-art {
+  min-height: 320px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#263e91,#10182c,#718fff);
+  display: grid;
+  place-items: center;
+  font-size: 90px;
+}
+
+.projects .card {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.project1 { background: linear-gradient(135deg,#253c83,#151c30); }
+.project2 { background: linear-gradient(135deg,#6a327d,#151c30); }
+.project3 { background: linear-gradient(135deg,#1b6b70,#151c30); }
+
+.contact {
+  text-align: center;
+  background: #10182b;
+}
+
+.contact p {
+  color: #aab0c2;
+  margin: 20px 0 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #78829b;
+  border-top: 1px solid #222a40;
+}
+
+@media(max-width:700px) {
+  nav {
+    padding: 20px 5%;
+  }
+
+  nav ul {
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 70px 7%;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">NOVA.</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">CREATIVE DIGITAL STUDIO</div>
+    <h1>We Create<br>Digital <span>Experiences.</span></h1>
+    <p>
+      We help ambitious brands transform ideas into
+      beautiful digital experiences that inspire,
+      engage and deliver results.
+    </p>
+    <a href="#projects" class="btn">Explore Our Work →</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <div class="tag">WHO WE ARE</div>
+      <h2 class="section-title">Ideas into reality.</h2>
+      <p class="subtitle">
+        NOVA is a creative digital studio focused on
+        creating meaningful experiences through
+        design, technology and innovation.
+        <br><br>
+        We believe great design isn't just about
+        looking good. It's about making an impact.
+      </p>
+      <a href="#contact" class="btn">Let's Talk</a>
+    </div>
+    <div class="about-art">✦</div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="tag">WHAT WE DO</div>
+  <h2 class="section-title">Our Services</h2>
+  <p class="subtitle">Everything you need to grow your digital presence.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="emoji">🎨</div>
+      <h3>UI/UX Design</h3>
+      <p>Beautiful and user-friendly interfaces designed for people.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">💻</div>
+      <h3>Web Development</h3>
+      <p>Fast, responsive and modern websites built for your brand.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🚀</div>
+      <h3>Brand Strategy</h3>
+      <p>Build a recognizable identity that connects with your audience.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">📱</div>
+      <h3>Digital Marketing</h3>
+      <p>Reach more people and grow your business online.</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="tag">OUR PORTFOLIO</div>
+  <h2 class="section-title">Selected Projects</h2>
+  <p class="subtitle">A few ideas we've brought to life.</p>
+
+  <div class="grid">
+    <div class="card project1">
+      <h3>Future Finance</h3>
+      <p>Fintech Website Design</p>
+    </div>
+    <div class="card project2">
+      <h3>Creative Culture</h3>
+      <p>Brand Identity</p>
+    </div>
+    <div class="card project3">
+      <h3>Eco Living</h3>
+      <p>E-commerce Experience</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">HAVE A PROJECT?</div>
+  <h2 class="section-title">Let's Build Something<br> Amazing Together.</h2>
+  <p>Have an idea? We'd love to hear about it.</p>
+  <a href="mailto:hello@novastudio.example" class="btn">Get In Touch →</a>
+</section>
+
+<footer>
+  <p>© 2026 NOVA Studio. All rights reserved.</p>
+  <p>Designed with creativity ✦</p>
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function() {
+    document.querySelectorAll('nav a').forEach(a => {
+      a.style.color = '#ccc';
+    });
+    this.style.color = '#718fff';
+  });
+});
+</script>
+
+</body>
+</html>
